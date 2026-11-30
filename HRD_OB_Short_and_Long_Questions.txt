@@ -1,0 +1,313 @@
+========================================================================================
+OEC-CSD702B: HUMAN RESOURCE DEVELOPMENT AND ORGANIZATIONAL BEHAVIOR (Open Elective-III)
+Simplified Question Bank: Short Answer & Long Answer Questions
+Source: HRM_Question_Bank_Filtered.xlsx | Short: 50 | Long: 50 | Total: 100
+========================================================================================
+
+----------------------------------------------------------------------------------------
+SECTION A: SHORT ANSWER TYPE QUESTIONS (50 Questions | 3 Marks Each)
+----------------------------------------------------------------------------------------
+
+1. [CO1 | 3M] Describe the scope of Human Resource Management (HRM).
+   Key Points: HRM covers recruitment, selection, training, performance appraisal, compensation, employee relations, compliance, and strategic planning.
+
+2. [CO1 | 3M] Examine the coverage areas of HRM in an organization.
+   Key Points: HRM includes manpower planning, job analysis, employee welfare, industrial relations, HR development, and legal compliance.
+
+3. [CO1 | 3M] Describe the basic structure of an HR department in a large organization.
+   Key Points: Typically includes divisions like recruitment, training, compensation, employee relations, and HR analytics, each led by specialists reporting to the HR Head.
+
+4. [CO1 | 3M] Examine the key functions performed by an HR department.
+   Key Points: The main functions are staffing, training & development, compensation management, performance appraisal, employee relations, and compliance.
+
+5. [CO1 | 3M] Describe the strategic role of HR in organizational growth.
+   Key Points: HR plays a strategic role by aligning HR policies with business goals, workforce planning, leadership development, and change management.
+
+6. [CO1 | 3M] Enumerate the role of an HR manager in talent acquisition.
+   Key Points: The HR manager oversees job postings, interviews, selection processes, and ensures the best candidates are hired efficiently.
+
+7. [CO1 | 3M] Describe the role of the HR manager in employee engagement.
+   Key Points: The HR manager initiates programs that foster motivation, communication, well-being, and a sense of belonging among employees.
+
+8. [CO1 | 3M] Examine how HR managers contribute to organizational planning.
+   Key Points: HR managers participate in forecasting manpower needs, analyzing skill gaps, and aligning workforce capabilities with future goals.
+
+9. [CO1 | 3M] Describe the internal structure of a typical HR team.
+   Key Points: It usually includes HR generalists, recruiters, training coordinators, payroll officers, and HRBP (HR Business Partners).
+
+10. [CO1 | 3M] Enumerate the function of HR in handling industrial relations.
+   Key Points: HR mediates disputes, negotiates with unions, ensures compliance with labor laws, and maintains harmonious work environments.
+
+11. [CO1 | 3M] Describe the importance of HR planning in a dynamic business environment.
+   Key Points: HR planning ensures the right talent is available at the right time, mitigating risks from market changes or employee turnover.
+
+12. [CO1 | 3M] Describe supply forecasting in HR planning.
+   Key Points: Supply forecasting estimates the future availability of human resources from within and outside the organization.
+
+13. [CO1 | 3M] Describe demand forecasting in HR planning.
+   Key Points: Demand forecasting involves predicting the number and types of employees needed in the future based on business plans.
+
+14. [CO1 | 3M] Describe trend analysis as a method of demand forecasting.
+   Key Points: Trend analysis uses historical HR data to predict future needs by identifying patterns and growth rates.
+
+15. [CO1 | 3M] Describe the Delphi technique in HR forecasting.
+   Key Points: The Delphi technique gathers expert opinions in multiple rounds to reach a consensus on future HR needs.
+
+16. [CO1 | 3M] Describe ratio analysis in HR forecasting.
+   Key Points: Ratio analysis uses relationships between business metrics (like sales or production) and manpower to estimate HR requirements.
+
+17. [CO1 | 3M] Describe workforce analysis in supply forecasting.
+   Key Points: It evaluates the current workforce's skills, demographics, and mobility to predict future supply availability.
+
+18. [CO1 | 3M] Describe replacement charts in supply forecasting.
+   Key Points: Replacement charts visually represent potential successors for key positions to ensure continuity in case of vacancies.
+
+19. [CO1 | 3M] Describe the role of HR managers in implementing HR plans.
+   Key Points: They ensure recruitment, training, and development activities align with forecasted needs and strategic goals.
+
+20. [CO1 | 3M] Describe how technology supports HR planning and forecasting.
+   Key Points: Technology aids with data analytics, scenario modeling, talent mapping, and automates planning processes using HRIS and AI tools.
+
+21. [CO2 | 3M] Explain the internal sources of recruitment.
+   Key Points: Internal sources include promotions, transfers, employee referrals, and rehiring former employees already familiar with the organization.
+
+22. [CO2 | 3M] Explain the external sources of recruitment.
+   Key Points: External sources include job portals, campus recruitment, employment agencies, social media, walk-ins, and job fairs.
+
+23. [CO2 | 3M] Explain the advantages of internal recruitment.
+   Key Points: Internal recruitment is cost-effective, motivates employees, reduces training time, and ensures cultural fit.
+
+24. [CO2 | 3M] Explain the disadvantages of external recruitment.
+   Key Points: It may be expensive, time-consuming, and bring uncertainty about the new employee’s fit and performance.
+
+25. [CO2 | 3M] Explain the selection process in HRM.
+   Key Points: The selection process involves screening, testing, interviewing, background checks, and final job offer issuance.
+
+26. [CO2 | 3M] Explain the importance of a structured selection process.
+   Key Points: A structured selection process ensures fairness, consistency, legal compliance, and alignment with job requirements.
+
+27. [CO2 | 3M] Explain the different sources of candidate selection.
+   Key Points: Sources include internal employees, employment exchanges, recruitment agencies, college campuses, and digital platforms.
+
+28. [CO2 | 3M] Explain the various methods of selection.
+   Key Points: Common methods are aptitude tests, personality tests, group discussions, interviews, and practical job simulations.
+
+29. [CO2 | 3M] Cite the role of preliminary interviews in selection.
+   Key Points: Preliminary interviews help screen unqualified applicants, saving time and resources in the final selection stages.
+
+30. [CO2 | 3M] Explain structured interviews as a method of selection.
+   Key Points: Structured interviews use a fixed set of questions to assess candidates consistently and objectively.
+
+31. [CO2 | 3M] Cite the difference between structured and unstructured interviews.
+   Key Points: Structured interviews follow a defined format; unstructured interviews are more conversational and flexible.
+
+32. [CO2 | 3M] Explain panel interviews and their benefits.
+   Key Points: Panel interviews involve multiple interviewers assessing a candidate, reducing individual bias and improving decision quality.
+
+33. [CO3 | 3M] Establish the need for assessing HRD needs.
+   Key Points: HRD needs assessment identifies skill gaps, training requirements, and performance issues to align development with organizational goals.
+
+34. [CO2 | 3M] Cite the process of HRD needs assessment.
+   Key Points: It involves organizational analysis, task analysis, and person analysis to identify where and what training is needed.
+
+35. [CO3 | 3M] Establish the importance of training in employee development.
+   Key Points: Training enhances skills, boosts productivity, improves job satisfaction, and supports career growth.
+
+36. [CO2 | 3M] Explain on-the-job training methods.
+   Key Points: On-the-job methods include job rotation, coaching, mentoring, and apprenticeship, allowing employees to learn while working.
+
+37. [CO2 | 3M] Explain off-the-job training methods.
+   Key Points: These methods include workshops, classroom training, simulations, e-learning, and seminars conducted outside the regular work environment.
+
+38. [CO2 | 3M] Explain non-training methods of HRD.
+   Key Points: Non-training methods include job enrichment, career planning, performance appraisal, counseling, and mentoring.
+
+39. [CO2 | 3M] Explain the role of e-learning in HRD.
+   Key Points: E-learning provides flexible, scalable, and cost-effective development through online modules, videos, and interactive courses.
+
+40. [CO2 | 3M] Explain how training needs are aligned with organizational goals.
+   Key Points: Training needs are identified based on strategic goals to ensure employees possess the necessary competencies for future success.
+
+41. [CO4 | 3M] Analyze the role of trade unions in shaping industrial relations in India.
+   Key Points: Trade unions play a crucial role by representing workers' interests, negotiating wages, ensuring job security, and acting as a bridge between workers and management to resolve conflicts.
+
+42. [CO4 | 3M] Deduce the changing trends in industrial disputes over the last decade.
+   Key Points: Industrial disputes have shifted from wage issues to concerns about contract labor, job insecurity, and working conditions, with a growing focus on legal and procedural mechanisms for resolution.
+
+43. [CO4 | 3M] Deduce how collective bargaining strengthens the relationship between employers and employees.
+   Key Points: Collective bargaining fosters trust and mutual respect by enabling dialogue, ensuring fair wages and work conditions, and reducing chances of disputes through agreed-upon contracts.
+
+44. [CO4 | 3M] Analyze the effectiveness of settlement machineries like conciliation and arbitration in resolving industrial disputes.
+   Key Points: These mechanisms offer timely and structured dispute resolution, reduce litigation, and promote industrial harmony, although delays and lack of implementation can hinder effectiveness.
+
+45. [CO4 | 3M] Analyze Maslow’s Need Hierarchy Theory in the context of employee motivation in modern workplaces.
+   Key Points: Maslow’s theory emphasizes fulfilling employees' basic to self-actualization needs; modern workplaces adapt it by offering financial security, recognition, and growth opportunities.
+
+46. [CO4 | 3M] Deduce Alderfer’s ERG Theory as a modification of Maslow’s model.
+   Key Points: ERG Theory condenses Maslow’s five needs into three (Existence, Relatedness, Growth) and allows flexibility in the order of need satisfaction, making it more applicable to diverse workforce motivations.
+
+47. [CO4 | 3M] Analyze McClelland’s Achievement Motivation Theory in enhancing managerial performance.
+   Key Points: The theory suggests individuals with high achievement needs are goal-oriented and perform better; organizations can leverage this by placing such individuals in challenging roles with performance feedback.
+
+48. [CO4 | 3M] Analyze the implications of McGregor’s Theory X and Theory Y for leadership style in organizations.
+   Key Points: Theory X assumes employees dislike work, leading to authoritative leadership, while
+
+49. [CO5 | 3M] Estimate how management’s approach affects the outcomes of industrial negotiations.
+   Key Points: A cooperative and transparent approach encourages trust and successful negotiation,
+
+50. [CO5 | 3M] Estimate the interplay between motivational theories and collective bargaining outcomes.
+   Key Points: Understanding employee motivations helps in crafting negotiation strategies that address core needs, leading to more satisfactory and sustainable collective agreements.
+
+----------------------------------------------------------------------------------------
+SECTION B: LONG ANSWER TYPE QUESTIONS (50 Questions | 5 Marks Each)
+----------------------------------------------------------------------------------------
+
+1. [CO1 | 5M] Describe the meaning of performance appraisal.
+   Key Points: Performance appraisal is a systematic evaluation of an employee’s job performance and productivity.
+
+2. [CO1 | 5M] Describe the objectives of performance appraisal.
+   Key Points: The main objectives are assessing performance, providing feedback, identifying training needs, and facilitating promotions.
+
+3. [CO1 | 5M] Describe the importance of performance appraisal in organizations.
+   Key Points: It helps in improving employee performance, identifying potential, and aiding HR decisions like promotions and increments.
+
+4. [CO2 | 5M] Cite any three methods of performance appraisal.
+   Key Points: Three methods are graphic rating scale, 360-degree feedback, and Management by Objectives (MBO).
+
+5. [CO2 | 5M] Cite the 360-degree appraisal method.
+   Key Points: This method collects feedback about an employee’s performance from multiple sources like peers, subordinates, and supervisors.
+
+6. [CO2 | 5M] Cite the Management by Objectives (MBO) approach.
+   Key Points: MBO involves setting specific measurable goals with each employee and then assessing their performance based on achievement.
+
+7. [CO3 | 5M] Explain the concept of potential appraisal.
+   Key Points: Potential appraisal is the evaluation of an employee’s capability to grow and perform in higher roles in the future.
+
+8. [CO3 | 5M] Explain the benefits of potential appraisal.
+   Key Points: Benefits include identifying future leaders, planning career development, and aligning employee potential with organizational goals.
+
+9. [CO3 | 5M] Explain the process of potential appraisal.
+   Key Points: It involves identifying key competencies, assessing current performance, gathering feedback, and predicting future performance.
+
+10. [CO3 | 5M] Explain how potential appraisal differs from performance appraisal.
+   Key Points: Performance appraisal evaluates current job performance, while potential appraisal forecasts future performance and growth.
+
+11. [CO4 | 5M] Explain the concept of wages.
+   Key Points: Wages are the monetary compensation paid by an employer to employees for their work or services.
+
+12. [CO4 | 5M] Explain the difference between wages and salary.
+   Key Points: Wages are paid on an hourly or daily basis, while salary is a fixed periodic payment, typically monthly.
+
+13. [CO4 | 5M] Explain the factors affecting wage determination.
+   Key Points: Factors include skill level, demand and supply of labor, cost of living, bargaining power, and government regulations.
+
+14. [CO4 | 5M] Explain the role of minimum wage legislation.
+   Key Points: Minimum wage laws ensure workers are paid fairly and protect them from exploitation by employers.
+
+15. [CO4 | 5M] Explain the concept of fair wages.
+   Key Points: Fair wages are wages that are above the minimum wage but below the capacity of the industry to pay, ensuring fairness.
+
+16. [CO4 | 5M] Explain the types of wage plans.
+   Key Points: Types include time-based wages, piece-rate system, incentive plans, and profit-sharing plans.
+
+17. [CO4 | 5M] Explain the difference between direct and indirect wages.
+   Key Points: Direct wages are paid directly to workers; indirect wages include non-cash benefits like insurance, housing, and bonuses.
+
+18. [CO4 | 5M] Explain the relevance of performance appraisal in training and development.
+   Key Points: It identifies skill gaps and helps plan targeted training programs for employee development.
+
+19. [CO4 | 5M] Explain the significance of Organizational Behaviour (OB) in today’s dynamic business environment.
+   Key Points: OB is crucial for enhancing employee engagement, improving productivity, and managing change effectively in a competitive and globalized business world.
+
+20. [CO4 | 5M] Estimate the role of OB in achieving organizational effectiveness.
+   Key Points: OB contributes to effectiveness by promoting understanding of behavior, improving communication, and enhancing leadership and decision-making.
+
+21. [CO4 | 5M] Explain the importance of applying OB concepts in business and management.
+   Key Points: Applying OB helps managers in motivating employees, resolving conflicts, leading teams, and creating positive work cultures.
+
+22. [CO4 | 5M] Estimate the scope of Organizational Behaviour in multidisciplinary research.
+   Key Points: OB draws from psychology, sociology, anthropology, and economics, making it broad in scope for analyzing human behavior in organizations.
+
+23. [CO4 | 5M] Explain the influence of managerial functions on organizational behavior.
+   Key Points: Functions like planning, organizing, leading, and controlling are key to shaping employee behavior and aligning it with organizational goals.
+
+24. [CO4 | 5M] Estimate the relevance of Mintzberg’s managerial roles in understanding OB.
+   Key Points: Mintzberg’s roles (interpersonal, informational, decisional) provide insights into how managers influence and respond to behavior in organizations.
+
+25. [CO4 | 5M] Explain the key skills required for managers to effectively apply OB principles.
+   Key Points: Interpersonal, communication, emotional intelligence, analytical thinking, and conflict resolution skills are essential for applying OB.
+
+26. [CO5 | 5M] Estimate the challenges faced by managers in applying OB in diverse workplaces.
+   Key Points: Challenges include cultural diversity, resistance to change, remote work dynamics, and managing generational differences.
+
+27. [CO5 | 5M] Estimate the effectiveness of OB tools in improving employee satisfaction.
+   Key Points: OB tools like motivation strategies, leadership development, and feedback systems significantly enhance job satisfaction and engagement.
+
+28. [CO5 | 5M] Estimate the applicability of Maslow’s Need Hierarchy Theory in modern organizations.
+   Key Points: Maslow’s theory remains relevant as organizations structure benefits and development programs around fulfilling hierarchical employee needs.
+
+29. [CO5 | 5M] Estimate the flexibility of Alderfer’s ERG Theory over Maslow’s model.
+   Key Points: ERG Theory allows regression and overlapping of needs, making it more adaptable to real-world organizational contexts.
+
+30. [CO5 | 5M] Estimate the impact of McClelland’s Achievement Motivation Theory on employee performance.
+   Key Points: Employees with high achievement needs tend to set challenging goals, leading to increased innovation and performance.
+
+31. [CO5 | 5M] Estimate the usefulness of McGregor’s Theory X and Theory Y in managing teams.
+   Key Points: Theory Y encourages participative management and empowerment, often resulting in higher motivation and creativity.
+
+32. [CO5 | 5M] Estimate how OB helps in identifying personality traits for team fit.
+   Key Points: OB uses personality assessments (like Big Five) to align individual traits with team roles, improving synergy and performance.
+
+33. [CO5 | 5M] Estimate the contribution of psychological growth stages in workplace behavior.
+   Key Points: Understanding growth stages helps managers support employees’ developmental needs and career aspirations.
+
+34. [CO5 | 5M] Estimate the determinants that most influence personality development in an organizational context.
+   Key Points: Heredity, environment, life experiences, and culture significantly influence how personality shapes behavior at work.
+
+35. [CO5 | 5M] Estimate the relevance of learning theories in employee training programs.
+   Key Points: Theories like classical and operant conditioning, and observational learning guide effective training design and reinforcement.
+
+36. [CO5 | 5M] Estimate the effectiveness of experiential learning in corporate environments.
+   Key Points: Experiential learning is highly effective as it promotes hands-on engagement, reflective thinking, and behavioral change.
+
+37. [CO5 | 5M] Estimate the significance of reinforcement in employee learning.
+   Key Points: Positive reinforcement boosts learning retention and encourages repeat behavior aligned with organizational goals.
+
+38. [CO5 | 5M] Estimate the influence of personality traits on leadership styles.
+   Key Points: Traits like extraversion, conscientiousness, and openness often correlate with transformational and participative leadership styles.
+
+39. [CO5 | 5M] Estimate how different leadership styles affect team motivation.
+   Key Points: Transformational leadership typically fosters high motivation, while autocratic styles may suppress creativity and engagement.
+
+40. [CO5 | 5M] Estimate the impact of situational leadership on managerial effectiveness.
+   Key Points: Situational leadership increases effectiveness by adapting style based on employee competence and commitment levels.
+
+41. [CO5 | 5M] Estimate the relationship between leadership and power dynamics in organizations.
+   Key Points: Leadership effectiveness depends on how power (legitimate, expert, referent) is exercised to influence and inspire followers.
+
+42. [CO5 | 5M] Estimate the role of emotional intelligence in leadership success.
+   Key Points: Leaders with high emotional intelligence manage teams better through empathy, self-regulation, and effective communication.
+
+43. [CO5 | 5M] Estimate the impact of OB on managing organizational change.
+   Key Points: OB helps in diagnosing resistance, planning interventions, and sustaining change through behavior and culture alignment.
+
+44. [CO5 | 5M] Estimate the benefits of studying OB for emerging managers.
+   Key Points: It equips managers with tools for understanding people, resolving conflict, and leading diverse and dynamic teams.
+
+45. [CO5 | 5M] Estimate the extent to which motivation theories influence reward systems.
+   Key Points: Theories guide structuring of intrinsic and extrinsic rewards aligned with employee needs and performance goals.
+
+46. [CO5 | 5M] Estimate how personality assessments aid in recruitment decisions.
+   Key Points: They help predict job fit, team compatibility, and potential for role success, improving hiring quality.
+
+47. [CO5 | 5M] Estimate the effectiveness of OB interventions in reducing turnover.
+   Key Points: Interventions like job redesign, leadership training, and employee recognition can significantly lower attrition rates.
+
+48. [CO5 | 5M] Estimate the role of organizational culture in shaping employee behavior.
+   Key Points: Culture sets norms and values that guide behavior, decision-making, and interpersonal relations within the organization.
+
+49. [CO5 | 5M] Estimate the impact of McClelland’s Achievement Motivation Theory on leadership effectiveness in modern organizations.
+   Key Points: Leaders driven by high achievement needs tend to set challenging goals, take calculated risks, and seek performance feedback, thereby fostering a results-oriented and motivated team culture.
+
+50. [CO5 | 5M] Estimate the role of personality development stages in shaping managerial decision-making skills.
+   Key Points: Different psychological growth stages influence emotional maturity, risk-taking ability, and ethical reasoning, all of which are crucial for sound managerial decisions and leadership effectiveness.
